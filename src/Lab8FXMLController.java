@@ -5,14 +5,19 @@
 
 import java.net.URL;
 import java.util.ResourceBundle;
+import javafx.fxml.FXML;
 import javafx.fxml.Initializable;
+import javafx.scene.layout.BorderPane;
 
 /**
  * FXML Controller class
  *
  * @author 2389873
  */
-public class FXMLController implements Initializable {
+public class Lab8FXMLController implements Initializable {
+
+    @FXML
+    private BorderPane drawingPaneArea;
 
     /**
      * Initializes the controller class.
