@@ -84,12 +84,13 @@ public class Lab8FXMLController implements Initializable {
    
         @FXML
     private void drawingAreaMouseDragged(MouseEvent event) {
-     
+  
         
         Circle c = new Circle(event.getX(), event.getY(), radius.getRadius());
+        if (event.getX() > drawingAreaPane.getMaxWidth()) {
         c.setFill(brushColor);
         drawingAreaPane.getChildren().add(c);
-    
+        }
     }
 
     @FXML
